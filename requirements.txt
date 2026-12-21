@@ -1,0 +1,6 @@
+# Verified Phase 1 (Week 1) dependencies — Windows x64 (.venv, Python 3.14.7)
+# Per R21 & OD13, only actually installed and pytest-verified packages are pinned here.
+# Phase 2+ packages (mediapipe, matplotlib, psutil) must be verified in .venv before pinning.
+numpy==2.5.5
+opencv-python==5.1.0.95
+pytest==9.2.0
