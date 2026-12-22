@@ -1,0 +1,106 @@
+{
+  "chrome.exe": {
+    "CLOSED_FIST": {
+      "type": "none",
+      "description": "Engagement / disarm gate"
+    },
+    "INDEX_POINT": {
+      "type": "key_press",
+      "keys": ["PageDown"],
+      "description": "Scroll down (PageDown)"
+    },
+    "VICTORY_V": {
+      "type": "key_press",
+      "keys": ["PageUp"],
+      "description": "Scroll up (PageUp)"
+    },
+    "THUMB_INDEX_PINCH": {
+      "type": "mouse_click",
+      "button": "left",
+      "description": "Left click"
+    },
+    "OPEN_PALM": {
+      "type": "key_combo",
+      "keys": ["Alt", "Left"],
+      "description": "Browser back (Alt+Left)"
+    }
+  },
+  "powerpnt.exe": {
+    "CLOSED_FIST": {
+      "type": "none",
+      "description": "Engagement / disarm gate"
+    },
+    "INDEX_POINT": {
+      "type": "key_press",
+      "keys": ["Right"],
+      "description": "Next Slide (Right)"
+    },
+    "VICTORY_V": {
+      "type": "key_press",
+      "keys": ["Left"],
+      "description": "Previous Slide (Left)"
+    },
+    "THUMB_INDEX_PINCH": {
+      "type": "key_press",
+      "keys": ["Space"],
+      "description": "Start/Advance (Space)"
+    },
+    "OPEN_PALM": {
+      "type": "key_press",
+      "keys": ["B"],
+      "description": "Black Screen Toggle (B)"
+    }
+  },
+  "vlc.exe": {
+    "CLOSED_FIST": {
+      "type": "none",
+      "description": "Engagement / disarm gate"
+    },
+    "OPEN_PALM": {
+      "type": "key_press",
+      "keys": ["Space"],
+      "description": "Play/Pause (Space)"
+    },
+    "INDEX_POINT": {
+      "type": "key_combo",
+      "keys": ["Ctrl", "Up"],
+      "description": "Volume Up (Ctrl+Up)"
+    },
+    "VICTORY_V": {
+      "type": "key_combo",
+      "keys": ["Ctrl", "Down"],
+      "description": "Volume Down (Ctrl+Down)"
+    },
+    "THUMB_INDEX_PINCH": {
+      "type": "key_combo",
+      "keys": ["Alt", "Right"],
+      "description": "Seek Forward (Alt+Right)"
+    }
+  },
+  "default": {
+    "CLOSED_FIST": {
+      "type": "none",
+      "description": "Engagement / disarm gate"
+    },
+    "OPEN_PALM": {
+      "type": "key_press",
+      "keys": ["MediaPlayPause"],
+      "description": "Play/Pause media"
+    },
+    "INDEX_POINT": {
+      "type": "key_press",
+      "keys": ["PageDown"],
+      "description": "Scroll / Page Down"
+    },
+    "VICTORY_V": {
+      "type": "key_press",
+      "keys": ["PageUp"],
+      "description": "Scroll / Page Up"
+    },
+    "THUMB_INDEX_PINCH": {
+      "type": "mouse_click",
+      "button": "left",
+      "description": "Left click"
+    }
+  }
+}

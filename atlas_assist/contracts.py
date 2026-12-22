@@ -1,6 +1,6 @@
-"""Typed inter-module contracts for ATLAS-Assist (Phase 1, Phase 2, & Phase 3).
+"""Typed inter-module contracts for ATLAS-Assist through Phase 4.
 
-Subsequent phase contracts remain deferred until their phase kickoffs per R03 and R22.
+Later phase contracts remain deferred until their kickoffs per R03 and R22.
 Note (R05): frozen=True prevents attribute rebinding; callers must treat ndarray
 buffers and nested containers as read-only snapshots by contract.
 """
@@ -8,6 +8,7 @@ buffers and nested containers as read-only snapshots by contract.
 from dataclasses import dataclass
 from enum import Enum, auto
 from typing import Optional
+
 import numpy as np
 
 
@@ -81,6 +82,15 @@ class GestureType(Enum):
     VICTORY_V = auto()
 
 
+class SystemState(Enum):
+    """High-level reliability state for gated assistive actions."""
+
+    IDLE = auto()
+    ARMED = auto()
+    ACTUATED = auto()
+    COOLDOWN = auto()
+
+
 @dataclass(frozen=True)
 class GesturePrediction:
     """Immutable-by-contract gesture classification and filtered pointer snapshot.
@@ -97,3 +107,23 @@ class GesturePrediction:
     gesture: GestureType
     confidence: float
     pointer_xy: tuple[float, float]
+
+
+@dataclass(frozen=True)
+class StateSnapshot:
+    """Immutable state/progress snapshot; action is set only on ACTUATED entry."""
+
+    state: SystemState
+    active_gesture: GestureType
+    gate_progress: float
+    persistence_progress: float
+    triggered_action: Optional[GestureType]
+
+
+@dataclass(frozen=True)
+class OSContext:
+    """Foreground identity; exe_name is lowercase for profile matching."""
+
+    exe_name: str
+    window_title: str
+    hwnd: int
